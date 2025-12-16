@@ -1,0 +1,308 @@
+{
+  "id": 10,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "UNKNOWN Petrax",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "13523537597",
+      "first_name": "Petrax"
+    },
+    "agente_principal": "Cecilia Martinez",
+    "agente_email": "cmartinez@prima.com.pe"
+  },
+  "fecha_conversacion": "28/04/25",
+  "conversacion": [
+    {
+      "fecha": "28/04/25",
+      "hora": "18:47:12",
+      "emisor": "Cliente",
+      "mensaje": "tengo una pregunta, mi esposa tiene la AFP en Integra"
+    },
+    {
+      "fecha": "28/04/25",
+      "hora": "18:47:50",
+      "emisor": "Cliente",
+      "mensaje": "OK"
+    },
+    {
+      "fecha": "28/04/25",
+      "hora": "18:48:56",
+      "emisor": "Cliente",
+      "mensaje": "te comento, mi esposa tiene AFP Integra, les envió la vida laboral tal como viene de la agencia española y le contestaron esto \"En relación a nuestra llamada de hace unos instantes, luego de revisar su \"Reporte de Cotizaciones\" de su entidad previsional de España, valido que contiene la referencia electrónica de Autenticidad en la Sede Electrónica de la Seguridad Social. Adicionalmente se evidencia los 36 meses de aportes mínimos solicitados. Por lo tanto, el documento es correcto, y no es necesario apostillarlo, siempre y cuando este documento sea acompañado con una copia simple de DNI español, al momento de iniciar el trámite.\" quería saber si en vuestro caso serviría el documento. Os lo envío para que puedan revisar"
+    },
+    {
+      "fecha": "28/04/25",
+      "hora": "18:49:06",
+      "emisor": "Cliente",
+      "mensaje": "📁 https://storage.googleapis.com/storage.botmaker.com/public/res/pri maafp/users/cb0c/fd39/5c7c/0782/80a7/9b8c/a802/5a89/cb0cfd395 c7c078280a79b8ca8025a89.pdf"
+    },
+    {
+      "fecha": "28/04/25",
+      "hora": "18:49:08",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:33:17",
+      "emisor": "Cliente",
+      "mensaje": "Buenos días"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:33:48",
+      "emisor": "Cliente",
+      "mensaje": "Consultas Asesoría ⚡ Consultas"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:33:54",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:34:17",
+      "emisor": "Agente",
+      "mensaje": "Hola Eduardo, ¿en qué te puedo ayudar el día de hoy?"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:34:26",
+      "emisor": "Cliente",
+      "mensaje": "Buenas tardes Oscar"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:34:33",
+      "emisor": "Cliente",
+      "mensaje": "me estoy retirando del pais"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:34:50",
+      "emisor": "Cliente",
+      "mensaje": "me dijeron que hacía falta mi vida laboral apostillada"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:35:01",
+      "emisor": "Cliente",
+      "mensaje": "tengo ahí un comentario para que puedas revisar por favor"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:35:08",
+      "emisor": "Cliente",
+      "mensaje": "te comento, mi esposa tiene AFP Integra, les envió la vida laboral tal como viene de la agencia española y le contestaron esto \"En relación a nuestra llamada de hace unos instantes, luego de revisar su \"Reporte de Cotizaciones\" de su entidad previsional de España, valido que contiene la referencia electrónica de Autenticidad en la Sede Electrónica de la Seguridad Social. Adicionalmente se evidencia los 36 meses de aportes mínimos solicitados. Por lo tanto, el documento es correcto, y no es necesario apostillarlo, siempre y cuando este documento sea acompañado con una copia simple de DNI español, al momento de iniciar el trámite.\" quería saber si en vuestro caso serviría el documento. Os lo envío para que puedan revisar"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:35:19",
+      "emisor": "Cliente",
+      "mensaje": "📁 https://storage.googleapis.com/storage.botmaker.com/public/res/pri maafp/users/903e/e175/4db7/c0cc/f299/2b94/b9ef/8c2d/903ee1754 db7c0ccf2992b94b9ef8c2d.pdf"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:35:23",
+      "emisor": "Cliente",
+      "mensaje": "me comentas"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:35:27",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:39:34",
+      "emisor": "Agente",
+      "mensaje": "Estimado Eduardo. verifico que estabas siendo atendido por tu ejecutiva exclusiva la Srta. Cecilia Martinez, en estos momentos ella se encuentra en una reunión, en cuanto culmine estaré derivando tu caso con ella para que pueda atenderte. Agradezco de antemano la comprensión."
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "10:39:48",
+      "emisor": "Cliente",
+      "mensaje": "OK Gracias"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:43:14",
+      "emisor": "Agente",
+      "mensaje": "Estimado Eduardo, muchas gracias por la amable espera, estamos derivando tu caso con tu ejecutiva exclusiva la Srta. Cecilia Martinez."
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:43:24",
+      "emisor": "Cliente",
+      "mensaje": "OK Gracias"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:44:36",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  Buenos días Eduardo, gracias por la espera aquí estoy para aclarar tu consulta."
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:44:46",
+      "emisor": "Cliente",
+      "mensaje": "Buenas tardes Cecilia"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:45:21",
+      "emisor": "Cliente",
+      "mensaje": "me estoy retirando del pais"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:45:22",
+      "emisor": "Cliente",
+      "mensaje": "me dijeron que hacía falta mi vida laboral apostillada"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:45:22",
+      "emisor": "Cliente",
+      "mensaje": "tengo ahí un comentario para que puedas revisar por favor"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:45:22",
+      "emisor": "Cliente",
+      "mensaje": "te comento, mi esposa tiene AFP Integra, les envió la vida laboral tal como viene de la agencia española y le contestaron esto \"En relación a nuestra llamada de hace unos instantes, luego de revisar su \"Reporte de Cotizaciones\" de su entidad previsional de España, valido que contiene la referencia electrónica de Autenticidad en la Sede Electrónica de la Seguridad Social. Adicionalmente se evidencia los 36 meses de aportes mínimos solicitados. Por lo tanto, el documento es correcto, y no es necesario apostillarlo, siempre y cuando este documento sea acompañado con una copia simple de DNI español, al momento de iniciar el trámite.\" quería saber si en vuestro caso serviría el documento. Os lo envío para que puedan revisar"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:45:22",
+      "emisor": "Cliente",
+      "mensaje": "me comentas"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:45:24",
+      "emisor": "Cliente",
+      "mensaje": "📁 https://storage.googleapis.com/storage.botmaker.com/public/res/pri maafp/users/3d55/4246/38c3/ba3e/7855/5303/71d1/868e/3d554246 38c3ba3e7855530371d1868e.pdf"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:48:12",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  Sobre el Documento de vida laboral te comparto las consideraciones que debes tener: -Toda documento emitido en el exterior al igual que la legalización de firmas debe estar legalizados por el Consulado Peruano en el extranjero y visados por el Ministerio de Relaciones Exteriores en el Perú, o también puede ser apostillado en caso en su país se utilice el sistema de la certificación a través de la Apostilla, bastará que los documentos públicos emitidos en su país cuenten con dicha certificación, sin que sea necesario realizar el trámite ante el Consulado Peruano y el Ministerio de Relaciones Exteriores en el Perú."
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:49:57",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  Te adjunto nuestra Cartilla Informativa para realizar el Trámite de Transferencia De Fondos al Exterior con toda la información detallada."
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:50:11",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  📁 https://storage.googleapis.com/storage.botmaker.com/public/res/pri maafp/agents/20250429-SeQy38gx6FVpSTmF7fh2B11K0lk2- B5G6L- VFJBTlNGRVJFTkNJQSBERSBGT05ET1MgQUwgRVhURVJJT1Ig RVhUUkFOSkVST1MgY2J1.docx"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:53:03",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  Eduardo en este caso, para este documento del exterior, Prima solicita lo informado líneas arriba."
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:53:27",
+      "emisor": "Cliente",
+      "mensaje": "OK"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:53:43",
+      "emisor": "Cliente",
+      "mensaje": "paciencia..."
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:55:53",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  Te comparto la ruta para que puedas ingresar el trámite de Transferencia de Fondos al Exterior a través de nuestra Agencia Virtual, donde el especialista evaluará toda la documentación enviada."
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:56:07",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "11:58:39",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  Eduardo, cuando tengas todos los requisitos, deberás hacer lo siguiente: 1. Ingresa con tu DNI y tu contraseña a https://miespacio.prima.com.pe/bienvenido 2. Ve a la sección de Mis trámites y selecciona Nueva Solicitud. 3. Si el trámite es para ti selecciona Trámite Personal, si lo haces a nombre de otro afiliado Selecciona Un trámite para otro afiliado Prima AFP. 4. En el buscador escribe el trámite que vas a realizar y hazle clic. Transferencias de Fondos al Exterior 5. Lee la información del trámite, adjunta los documentos solicitados, sigue los pasos y ¡Listo!"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "12:08:07",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  ¿Algo más en lo que pueda ayudarte Eduardo?"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "12:08:20",
+      "emisor": "Cliente",
+      "mensaje": "Por el momento es todo, gracias"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "12:10:04",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  Si tienes alguna otra consulta, no dudes en escribirnos a este canal de atención exclusiva. Te brindaremos el servicio y soporte personalizado resolviendo tus consultas. ¡Que tengas un excelente día!"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "12:10:32",
+      "emisor": "Cliente",
+      "mensaje": "Igualmente"
+    },
+    {
+      "fecha": "29/04/25",
+      "hora": "12:11:43",
+      "emisor": "Agente",
+      "mensaje": "Cecilia  En base a tu experiencia con el Canal Exclusivo de Prima AFP, ¿qué tan probable es que recomiendes a Prima AFP a un familiar, amigo o colega? Donde 0 significa \"Definitivamente NO lo recomendaría\" y 10 significa \" Definitivamente SÍ lo recomendaría\""
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "tengo una pregunta, mi esposa tiene la AFP en Integra",
+    "solucion_agente": "Hola Eduardo, ¿en qué te puedo ayudar el día de hoy?",
+    "frases_frustracion": [],
+    "frases_empatia": [
+      "Hola Eduardo, ¿en qué te puedo ayudar el día de hoy?",
+      "Estimado Eduardo, muchas gracias por la amable espera, estamos derivando tu caso con tu ejecutiva exclusiva la Srta. Cecilia Martinez.",
+      "Cecilia  Buenos días Eduardo, gracias por la espera aquí estoy para aclarar tu consulta."
+    ],
+    "saludo_inicial_agente": "Hola Eduardo, ¿en qué te puedo ayudar el día de hoy?",
+    "despedida_agente": "Cecilia  Si tienes alguna otra consulta, no dudes en escribirnos a este canal de atención exclusiva. Te brindaremos el servicio y soporte personalizado resolviendo tus consultas. ¡Que tengas un excelente día!",
+    "tiempo_primera_respuesta": "-492 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 0,
+    "hubo_llamada": true,
+    "se_resolvio": "Sí",
+    "duracion_total": "1054 minutos",
+    "total_mensajes": 60,
+    "mensajes_cliente": 30,
+    "mensajes_agente": 13
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 5,
+      "etiqueta": "Excelente"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 5,
+      "etiqueta": "Excelente"
+    },
+    "feedback": "Has mostrado un trato cercano, respetuoso y paciente. Reconoce la necesidad del afiliado, explica el trámite con detalle, comparte cartillas, audios, rutas y pasos específicos, y valida varias veces la espera del usuario. Para elevar aún más la experiencia, podrías incorporar una breve validación emocional cuando el afiliado expresa preocupación sobre los requisitos o la necesidad de apostilla, reforzando con frases como “entiendo que esto puede ser confuso, gracias por permitirme revisarlo con usted”."
+  }
+}

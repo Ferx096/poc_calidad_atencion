@@ -1,0 +1,502 @@
+{
+  "id": 4,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "UNKNOWN Karin",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "51998375816",
+      "first_name": "Karin"
+    },
+    "agente_principal": "Christian Pérez",
+    "agente_email": "cperez@prima.com.pe"
+  },
+  "fecha_conversacion": "21/11/25",
+  "conversacion": [
+    {
+      "fecha": "21/11/25",
+      "hora": "09:46:17",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "09:53:04",
+      "emisor": "Cliente",
+      "mensaje": "Ya?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "09:57:27",
+      "emisor": "Cliente",
+      "mensaje": "Hola"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "09:57:53",
+      "emisor": "Cliente",
+      "mensaje": "Buenos dias"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:01:10",
+      "emisor": "Cliente",
+      "mensaje": "¡Tengo una consulta!"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:19:25",
+      "emisor": "Agente",
+      "mensaje": "Christian  Hola Karin, bienvenida al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:19:43",
+      "emisor": "Cliente",
+      "mensaje": "Hola"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:20:02",
+      "emisor": "Cliente",
+      "mensaje": "Como es el retiro por jubilacion anticipada"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:20:17",
+      "emisor": "Cliente",
+      "mensaje": "Tengo 57 años y aporte hace mas de 20"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:20:32",
+      "emisor": "Cliente",
+      "mensaje": "Y mi esposo tiene 63 y tambien aporta hace mas de 20"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:20:38",
+      "emisor": "Cliente",
+      "mensaje": "Mas de 30"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:21:40",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimada Karin, permíteme un momento para poder ingresar al sistema y revisarlo por favor."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:21:48",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:22:03",
+      "emisor": "Cliente",
+      "mensaje": "Karin Morris peyon de alegre Dni 07866667"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:22:14",
+      "emisor": "Cliente",
+      "mensaje": "Hugo Alegre Brousset Dni 06515368"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:30:15",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimada Karin, gracias por la espera, respecto a tu consulta y a tu fondo, verifico que tienes 57 años y tienes vínculo laboral con la empresa RTM CONSULTING SOCIEDAD ANONIMA CERRADA. En la actualidad, existen dos modalidades de jubilación anticipada que son: a) Jubilación por Desempleo (REJA) b) Jubilación Anticipada Ordinaria (JAO) Como actualmente estás trabajando, descartamos la jubilación REJA, por lo que a continuación te daré la información que corresponde a la *Jubilación Anticipada Ordinaria - JAO.*"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:30:34",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:33:00",
+      "emisor": "Agente",
+      "mensaje": "Christian  *JUBILACIÓN ANTICIPADA ORDINARIA* Es una modalidad que te permite jubilarte anticipadamente, independientemente de si estás trabajando o no, sin embargo, el fondo que tengas acumulado, en la actualidad te debe permitir acceder a una pensión igual o mayor al 40% de tu remuneración mensual promedio. *Requisitos* • Ser menor de 65 años. • Que el fondo te permita acceder a una pensión igual o mayor al 40% de su remuneración mensual promedio. • Demostrar 72 aportes mensuales en los últimos 120 meses anteriores a tu solicitud. Puedes regularizar hasta un máximo de 24 aportes para completar este requisito, siempre que no hayas tenido vínculo laboral en los períodos a pagar. • Tener al menos 55 años de edad. • Si eres peruano te informamos que, para realizar el presente trámite deberás adjuntar el último DNI emitido por RENIEC, se encuentre este vigente o no."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:33:17",
+      "emisor": "Agente",
+      "mensaje": "Christian  Para saber si accedes a la JAO (Jubilación anticipada Ordinaria) se debe realizar una evaluación previa a través de nuestra agencia virtual. Solo si calificases a una pensión, tendrías la opción de retirar hasta el 95.5% de tu fondo."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:36:39",
+      "emisor": "Agente",
+      "mensaje": "Christian  Para finalizar, te enviaré el procedimiento para que puedas registrar tu trámite en nuestra agencia virtual. 1. Ingresa con tu DNI y tu contraseña a https://miespacio.prima.com.pe/bienvenido 2. Ve a la sección de Mis trámites y selecciona *Nueva Solicitud.* 3. Si el trámite es para ti selecciona *Trámite Personal.* 4. En el buscador escribe el trámite que vas a realizar *Pensión de Jubilación Anticipada Ordinaria* - JAO y hazle clic. 5. Lee la información del trámite, adjunta los documentos solicitados, sigue los pasos y ¡Listo! Deberás adjuntar tu DNI en ambas caras. Si eres casado, el DNI de tu esposa y tu partida de matrimonio civil con una antigüedad no mayor a seis meses. Si tienes hijos menores de 18, el DNI de cada uno y su partida de nacimiento. *En un plazo de cinco días útiles se te enviará la respuesta a la evaluación realizada.*"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:37:17",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:38:25",
+      "emisor": "Agente",
+      "mensaje": "Christian  Respecto a la consulta por tu esposo, solo te puedo brindar información referencial ya que por seguridad es importante que sea él mismo el que nos contacte. Tu esposo, actualmente ¿también se encuentra trabajando en planilla?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:40:36",
+      "emisor": "Cliente",
+      "mensaje": "Si"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:42:37",
+      "emisor": "Agente",
+      "mensaje": "Christian  ¡Perfecto!, entonces para él se aplica el mismo procedimiento, siempre y cuando sea mayor de 55 años."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "10:51:27",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimada Karin, ¿todo claro con la información brindada?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:13:27",
+      "emisor": "Cliente",
+      "mensaje": "Si gracias"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:14:55",
+      "emisor": "Agente",
+      "mensaje": "Christian  Fue un gusto atenderte Karin. Cualquier duda que tengas nos escribes por favor para poder ayudarte. Antes de finalizar te enviaré una breve encuesta para que *califiques la calidad de mi atención en esta conversación.* ¡Que tengas un excelente fin de semana!."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:15:03",
+      "emisor": "Agente",
+      "mensaje": "Christian  En base a tu experiencia con el Canal Exclusivo de Prima AFP, ¿qué tan probable es que recomiendes a Prima AFP a un familiar, amigo o colega? Donde 1 significa \"Definitivamente NO lo recomendaría\" y 10 significa \" Definitivamente SÍ lo recomendaría\""
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:17:28",
+      "emisor": "Cliente",
+      "mensaje": "Hola"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:21:08",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:26:02",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimada Karin, verifico que tienes otra consulta, cuéntame en qué puedo ayudarte,"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:26:12",
+      "emisor": "Cliente",
+      "mensaje": "Si mira"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:26:18",
+      "emisor": "Cliente",
+      "mensaje": "Dicen que no aplico"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:26:21",
+      "emisor": "Cliente",
+      "mensaje": "Pero por que?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:26:37",
+      "emisor": "Cliente",
+      "mensaje": "Mi esposo tambien esta averiguando para el"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:26:51",
+      "emisor": "Agente",
+      "mensaje": "Christian  Permíteme revisarlo."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:28:01",
+      "emisor": "Cliente",
+      "mensaje": "Por favor"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:28:04",
+      "emisor": "Cliente",
+      "mensaje": "Y el de mi esposo"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:30:06",
+      "emisor": "Agente",
+      "mensaje": "Christian  Lo que estoy identificando, estimada Karin es que esa imagen corresponde al trámite de Jubilación Anticipada por Desempleo REJA. El trámite que tú y tu esposo tienen que ingresar es *Jubilación Anticipada Ordinaria.* Para saber si accedes a la JAO (Jubilación anticipada Ordinaria) se debe realizar una evaluación previa a través de nuestra agencia virtual. Solo si calificases a una pensión, tendrías la opción de retirar hasta el 95.5% de tu fondo."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:30:37",
+      "emisor": "Cliente",
+      "mensaje": "Pero no encuentro el link"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:30:58",
+      "emisor": "Cliente",
+      "mensaje": "No hay esa opcion"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:32:56",
+      "emisor": "Agente",
+      "mensaje": "Christian  Te enviaré nuevamente la ruta que tanto tú y tu esposo deben seguir para ingresar la solicitud de evaluación."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:33:07",
+      "emisor": "Cliente",
+      "mensaje": "Ya la tengo"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:33:13",
+      "emisor": "Cliente",
+      "mensaje": "Pero no encuentro eso que dice joao"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:33:27",
+      "emisor": "Agente",
+      "mensaje": "Christian"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:33:52",
+      "emisor": "Agente",
+      "mensaje": "Christian  Me confirmas si llegas a verlo, es JAO."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:34:10",
+      "emisor": "Cliente",
+      "mensaje": "Donde esta el buscador"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:34:58",
+      "emisor": "Agente",
+      "mensaje": "Christian  Dentro de tu zona web, la opción es Mis trámites - Nueva solicitud de trámite - Trámite Personal."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:35:25",
+      "emisor": "Cliente",
+      "mensaje": "Ya encontre"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:36:18",
+      "emisor": "Agente",
+      "mensaje": "Christian  ¡Excelente! con esa ruta tú y tu esposo podrán ingresar la solicitud de evaluación."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:37:46",
+      "emisor": "Cliente",
+      "mensaje": "📁 https://storage.googleapis.com/storage.botmaker.com/public/res/pri maafp/users/a799/a64e/9775/d38c/91ed/85e1/56e0/6fc4/a799a64e 9775d38c91ed85e156e06fc4.pdf"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:38:03",
+      "emisor": "Cliente",
+      "mensaje": "Como saber si cumplo con los requisitos?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:40:38",
+      "emisor": "Agente",
+      "mensaje": "Christian  Los requisitos son los siguientes: • Ser menor de 65 años. • Que el fondo te permita acceder a una pensión igual o mayor al 40% de su remuneración mensual promedio. • Demostrar 72 aportes mensuales en los últimos 120 meses anteriores a tu solicitud. Puedes regularizar hasta un máximo de 24 aportes para completar este requisito, siempre que no hayas tenido vínculo laboral en los períodos a pagar. • Tener al menos 55 años de edad. • Si eres peruano te informamos que, para realizar el presente trámite deberás adjuntar el último DNI emitido por RENIEC, se encuentre este vigente o no."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:41:01",
+      "emisor": "Cliente",
+      "mensaje": "Pero por cuanto tiempo?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:41:06",
+      "emisor": "Cliente",
+      "mensaje": "Eso como se?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:41:18",
+      "emisor": "Agente",
+      "mensaje": "Christian  Pero para que te confirmemos si accedes al trámite necesariamente debes ingresar la solicitud de evaluación."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:41:21",
+      "emisor": "Cliente",
+      "mensaje": "Yo se que tengo 700000"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:43:07",
+      "emisor": "Cliente",
+      "mensaje": "A quien tengo que poner a mis hijos?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:43:11",
+      "emisor": "Cliente",
+      "mensaje": "A mi esposo?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:43:19",
+      "emisor": "Agente",
+      "mensaje": "Christian  En la solicitud, van a revisar tus ingresos en base a tus últimos 10 años de remuneraciones. La pensión que se calcule, debe ser igual o menor al 40% del promedio de esos 10 años de ingresos."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:44:32",
+      "emisor": "Agente",
+      "mensaje": "Christian  Deberás adjuntar tu DNI en ambas caras. Si eres casado, el DNI de tu esposa y tu partida de matrimonio civil con una antigüedad no mayor a seis meses. Si tienes hijos menores de 18, el DNI de cada uno y su partida de nacimiento."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:45:36",
+      "emisor": "Cliente",
+      "mensaje": "Y a quien pongo de beneficiarios"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:46:12",
+      "emisor": "Agente",
+      "mensaje": "Christian  Ellos serían tus beneficiarios."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:46:30",
+      "emisor": "Cliente",
+      "mensaje": "Y mi esposo?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:47:01",
+      "emisor": "Agente",
+      "mensaje": "Christian  La información es la misma para ti y tu esposo."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:48:05",
+      "emisor": "Cliente",
+      "mensaje": "Me refiero a que si tengo que ponerlo como beneficiario?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:48:53",
+      "emisor": "Agente",
+      "mensaje": "Christian  Si claro, por ley corresponde que lo ingreses, así como él debe registrarte como esposa."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:49:05",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "11:59:55",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimada Karin, una vez recibida la respuesta a la evaluación, se te indicará si calificas para la pensión anticipada. En caso no accedas, en la carta se indicará cuánto es el monto que le falta a tu fondo para calificar."
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "12:05:30",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "12:05:34",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "12:06:00",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimada Karin ¿hay algo más en lo que pueda ayudarte?"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "12:19:51",
+      "emisor": "Cliente",
+      "mensaje": "No gracias"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "12:20:50",
+      "emisor": "Agente",
+      "mensaje": "Christian  Un gusto atenderte Karin. Cualquier duda que tengas nos escribes por favor para poder ayudarte. Antes de finalizar te enviaré una breve encuesta para que *califiques la calidad de mi atención en esta conversación.* ¡Que tengas un excelente día!"
+    },
+    {
+      "fecha": "21/11/25",
+      "hora": "12:20:58",
+      "emisor": "Agente",
+      "mensaje": "Christian  En base a tu experiencia con el Canal Exclusivo de Prima AFP, ¿qué tan probable es que recomiendes a Prima AFP a un familiar, amigo o colega? Donde 1 significa \"Definitivamente NO lo recomendaría\" y 10 significa \" Definitivamente SÍ lo recomendaría\""
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "Como es el retiro por jubilacion anticipada",
+    "solucion_agente": "Christian  Hola Karin, bienvenida al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+    "frases_frustracion": [],
+    "frases_empatia": [
+      "Christian  Hola Karin, bienvenida al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+      "Christian  Estimada Karin, permíteme un momento para poder ingresar al sistema y revisarlo por favor.",
+      "Christian  Fue un gusto atenderte Karin. Cualquier duda que tengas nos escribes por favor para poder ayudarte. Antes de finalizar te enviaré una breve encuesta para que *califiques la calidad de mi atención en esta conversación.* ¡Que tengas un excelente fin de semana!."
+    ],
+    "saludo_inicial_agente": "Christian  Hola Karin, bienvenida al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+    "despedida_agente": "Christian  Un gusto atenderte Karin. Cualquier duda que tengas nos escribes por favor para poder ayudarte. Antes de finalizar te enviaré una breve encuesta para que *califiques la calidad de mi atención en esta conversación.* ¡Que tengas un excelente día!",
+    "tiempo_primera_respuesta": "33 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 10,
+    "hubo_llamada": false,
+    "se_resolvio": "Sí",
+    "duracion_total": "160 minutos",
+    "total_mensajes": 92,
+    "mensajes_cliente": 45,
+    "mensajes_agente": 30
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 4,
+      "etiqueta": "Bueno"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 5,
+      "etiqueta": "Excelente",
+      "comentario": null
+    },
+    "feedback": "Has brindado explicaciones muy claras y completas sobre los requisitos, modalidades y pasos del trámite, mostrando paciencia ante las reiteradas dudas de la afiliada. La conversación se mantiene cordial y con un acompañamiento constante, lo cual transmite seguridad y confianza. Para seguir mejorando, sería valioso incluir validaciones emocionales cuando la afiliada expresa confusión o preocupación, por ejemplo cuando no encuentra la opción que mencionas o cuando insiste en entender por qué no califica. Frases como “entiendo que puede ser confuso al inicio, gracias por su paciencia” ayudan a disminuir la tensión y fortalecen la percepción de apoyo. También sería útil confirmar en algunos tramos que comprendiste su duda antes de responder, especialmente cuando ella repite preguntas sobre beneficiarios o requisitos."
+
+  }
+}

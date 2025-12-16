@@ -1,0 +1,134 @@
+{
+  "id": 9,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "UNKNOWN Gus",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "51959150698",
+      "first_name": "Gus"
+    },
+    "agente_principal": "Brani Morales",
+    "agente_email": "branijmorales@prima.com.pe"
+  },
+  "fecha_conversacion": "24/09/25",
+  "conversacion": [
+    {
+      "fecha": "24/09/25",
+      "hora": "13:53:35",
+      "emisor": "Cliente",
+      "mensaje": "Como hacemos con estas diferencias?"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "13:54:05",
+      "emisor": "Cliente",
+      "mensaje": "Me están tentando cambiarme."
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "13:54:10",
+      "emisor": "Cliente",
+      "mensaje": "Que puedo hacer?"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:19:23",
+      "emisor": "Cliente",
+      "mensaje": "Voy a recibir alguna respuesta? O tenemos silencio administrativo"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:40:52",
+      "emisor": "Agente",
+      "mensaje": "Brani  Hola Gustavo, un gusto contactarme contigo nuevamente. La rentabilidad frente a Habitat pudo haber tenido algunos periodos de diferencias, sin embargo esto no garantizará a futuro."
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:43:04",
+      "emisor": "Agente",
+      "mensaje": "Brani  Gustavo, podemos coordinar una reunión virtual para poder ampliar en detalle y atender a tus consultas, indícame si tienes disponibilidad en los próximos días."
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:45:04",
+      "emisor": "Cliente",
+      "mensaje": "Si"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:45:07",
+      "emisor": "Cliente",
+      "mensaje": "Dime cuando"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:45:11",
+      "emisor": "Cliente",
+      "mensaje": "Grcias"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:47:05",
+      "emisor": "Agente",
+      "mensaje": "Brani  Tengo disponible mañana jueves 25 y viernes 26 , 4:30, 5:00 o la próxima semana Lunes 29, martes 30, 11:00, 11:30 y 12:00 Me confirmas tu horario para enviarte la invitación a tu correo"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:47:41",
+      "emisor": "Cliente",
+      "mensaje": "Mañana 4.30"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:47:43",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:51:11",
+      "emisor": "Agente",
+      "mensaje": "Brani  Bien Gustavo, la invitación fue enviada a tu correo electrónico, nos ponemos en contacto mañana jueves 25 a las 4:30 pm, recuerda que puedes contactarme por este medio cuando necesites alguna asesoría sobre tu fondo de pensiones. Estaré encantada de asesorarte en lo que necesites. ¡Que tengas un lindo día!"
+    },
+    {
+      "fecha": "24/09/25",
+      "hora": "14:58:02",
+      "emisor": "Agente",
+      "mensaje": "Brani  En base a tu experiencia con el Canal Exclusivo de Prima AFP, ¿qué tan probable es que recomiendes a Prima AFP a un familiar, amigo o colega? Donde 1 significa \"Definitivamente NO lo recomendaría\" y 10 significa \" Definitivamente SÍ lo recomendaría\""
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "Como hacemos con estas diferencias?",
+    "solucion_agente": "Brani  Hola Gustavo, un gusto contactarme contigo nuevamente. La rentabilidad frente a Habitat pudo haber tenido algunos periodos de diferencias, sin embargo esto no garantizará a futuro.",
+    "frases_frustracion": [
+      "Voy a recibir alguna respuesta? O tenemos silencio administrativo"
+    ],
+    "frases_empatia": [
+      "Brani  Hola Gustavo, un gusto contactarme contigo nuevamente. La rentabilidad frente a Habitat pudo haber tenido algunos periodos de diferencias, sin embargo esto no garantizará a futuro."
+    ],
+    "saludo_inicial_agente": "Brani  Hola Gustavo, un gusto contactarme contigo nuevamente. La rentabilidad frente a Habitat pudo haber tenido algunos periodos de diferencias, sin embargo esto no garantizará a futuro.",
+    "despedida_agente": "Brani  Bien Gustavo, la invitación fue enviada a tu correo electrónico, nos ponemos en contacto mañana jueves 25 a las 4:30 pm, recuerda que puedes contactarme por este medio cuando necesites alguna asesoría sobre tu fondo de pensiones. Estaré encantada de asesorarte en lo que necesites. ¡Que tengas un lindo día!",
+    "tiempo_primera_respuesta": "47 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 3,
+    "hubo_llamada": false,
+    "se_resolvio": "Sí",
+    "duracion_total": "66 minutos",
+    "total_mensajes": 36,
+    "mensajes_cliente": 9,
+    "mensajes_agente": 5
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 3,
+      "etiqueta": "Aceptable"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 3,
+      "etiqueta": "Aceptable"
+    },
+    "feedback": "Has respondido con cordialidad y ofrecido una propuesta concreta de solución: coordinar una reunión virtual para profundizar en las dudas del afiliado. Esto demuestra disposición para ayudar. Para mejorar, habría sido importante brindar una respuesta inmediata a su primera consulta, ya que el afiliado estuvo más de 25 minutos sin recibir atención y expresó inquietud (“Voy a recibir alguna respuesta? O tenemos silencio administrativo”). En esos momentos, una validación emocional como “entiendo su preocupación, gracias por su paciencia, ya reviso su caso” habría fortalecido la percepción de cercanía. También hubiera sido útil ofrecer una explicación más clara frente a su pregunta inicial sobre “las diferencias” en rentabilidad, de manera breve pero informativa, antes de proponer la reunión."
+  }
+}

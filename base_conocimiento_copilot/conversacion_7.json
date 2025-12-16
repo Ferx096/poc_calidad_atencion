@@ -1,0 +1,392 @@
+{
+  "id": 7,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "Zr Jl",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "51999048558",
+      "first_name": "Jl",
+      "last_name": "Zr"
+    },
+    "agente_principal": "Christian Pérez",
+    "agente_email": "cperez@prima.com.pe"
+  },
+  "fecha_conversacion": "03/02/25",
+  "conversacion": [
+    {
+      "fecha": "04/02/25",
+      "hora": "09:03:03",
+      "emisor": "Agente",
+      "mensaje": "Christian  Template: Hola José , bienvenido a Prima AFP, hemos identificado que te contactaste fuera de nuestro horario de atención. ¿en qué te puedo ayudar el día de hoy?"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "09:36:23",
+      "emisor": "Agente",
+      "mensaje": "Christian  Hola José, verifico que estás intentando el retiro de tus fondos voluntarios, pero aparece el mensaje que me acabas de enviar en la imagen ¿cierto?"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "09:39:13",
+      "emisor": "Agente",
+      "mensaje": "Christian  En este caso, te voy a brindar una ruta alterna, a fin de que puedas registrar tu solicitud."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "09:41:26",
+      "emisor": "Agente",
+      "mensaje": "Christian  *TRÁMITE ASISTIDO CON BIOMETRÍA* • Ingresa con tu DNI y tu contraseña a *https://miespacio.prima.com.pe/bienvenido* • Ve a la sección de Mis trámites y selecciona *Nueva Solicitud.* • Si el trámite es para ti selecciona *Trámite Personal* • En el buscador escribe el trámite que vas a realizar y hazle clic, en la barra de buscar escribe *Trámite asistido con biometría.* No olvidar mencionar en el campo de notas que deseas retirar la cantidad de xxx de tu fondo de libre disponibilidad y que no puedes hacerlo por la ruta regular ya que aparece un mensaje indicando que tiene un trámite en curso, cuando no lo tienes. • Luego, lee la información del trámite, *adjunta los documentos solicitados (DNI y voucher con el número de cuenta en formato PDF)* , luego pasarás una breve validación facial a través de la cámara, sigue los pasos y ¡Listo!"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:18:48",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimado José, ¿cuentas con disponibilidad para poder comunicarme contigo por este medio? de esa forma podría ayudarte en linea."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:19:44",
+      "emisor": "Cliente",
+      "mensaje": "si por supuesto que cuento con disponibilidad, es una cuenta de aporte voluntario"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:20:37",
+      "emisor": "Agente",
+      "mensaje": "Christian  Bien, te voy a enviar un enlace para llamada, le das clic para que la comunicación se realice."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:20:58",
+      "emisor": "Agente",
+      "mensaje": "Christian  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:23:48",
+      "emisor": "Agente",
+      "mensaje": "Christian"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:24:29",
+      "emisor": "Agente",
+      "mensaje": "Christian  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:30:01",
+      "emisor": "Agente",
+      "mensaje": "Christian  Señor José"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:30:09",
+      "emisor": "Agente",
+      "mensaje": "Christian  Lo llamaré nuevamente"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:30:47",
+      "emisor": "Cliente",
+      "mensaje": "ok"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:32:30",
+      "emisor": "Agente",
+      "mensaje": "Christian  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:34:43",
+      "emisor": "Agente",
+      "mensaje": "Christian  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:36:19",
+      "emisor": "Agente",
+      "mensaje": "Christian  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:36:22",
+      "emisor": "Cliente",
+      "mensaje": "Se corto de nuevo"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:38:10",
+      "emisor": "Agente",
+      "mensaje": "Christian  Me escribe cuando esté en su casa para llamarlo nuevamente, estimado José"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:38:29",
+      "emisor": "Agente",
+      "mensaje": "Christian  Voy a mantener la ventana activa"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:44:39",
+      "emisor": "Agente",
+      "mensaje": "Christian  Quedo a la espera de su confirmación."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:51:37",
+      "emisor": "Cliente",
+      "mensaje": "retomamos la comunicacion por favor"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:52:17",
+      "emisor": "Agente",
+      "mensaje": "Christian  Muy bien, lo vuelvo a llamar."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:52:24",
+      "emisor": "Agente",
+      "mensaje": "Christian  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:53:47",
+      "emisor": "Cliente",
+      "mensaje": "hola"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:54:04",
+      "emisor": "Agente",
+      "mensaje": "Christian  Me logra oír señor José?"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:54:19",
+      "emisor": "Cliente",
+      "mensaje": "si si te escucho"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:54:39",
+      "emisor": "Agente",
+      "mensaje": "Christian  Yo no lo oigo"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:54:56",
+      "emisor": "Agente",
+      "mensaje": "Christian  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:55:38",
+      "emisor": "Cliente",
+      "mensaje": "si si te escucho"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:56:06",
+      "emisor": "Cliente",
+      "mensaje": "no, estoy en mi laptop"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:56:50",
+      "emisor": "Cliente",
+      "mensaje": "en proceso"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:58:19",
+      "emisor": "Cliente",
+      "mensaje": "ya estoy en mis tramites"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:58:42",
+      "emisor": "Cliente",
+      "mensaje": "ya"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:58:53",
+      "emisor": "Cliente",
+      "mensaje": "ya"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "10:59:43",
+      "emisor": "Cliente",
+      "mensaje": "listo"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:00:28",
+      "emisor": "Cliente",
+      "mensaje": "yaa"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:02:08",
+      "emisor": "Agente",
+      "mensaje": "Christian  Buenos días, deseo retirar mis aportes voluntarios, si embargo, no puedo hacerlo ya que la web me muestra un mensaje indicando que tengo un trámite en curso cuando eso es falso. Por favor pido su apoyo ya que me urge realizar el retiro."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:03:10",
+      "emisor": "Cliente",
+      "mensaje": "ok hecho"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:08:16",
+      "emisor": "Cliente",
+      "mensaje": "ok, un minuto"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:12:40",
+      "emisor": "Cliente",
+      "mensaje": "LISTO, ahora si los acepto"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:13:33",
+      "emisor": "Cliente",
+      "mensaje": "ok"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:13:43",
+      "emisor": "Agente",
+      "mensaje": "Christian  Ahora sigue el reconocimiento facial"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:14:57",
+      "emisor": "Cliente",
+      "mensaje": "ok"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:17:41",
+      "emisor": "Agente",
+      "mensaje": "Christian  Le indicaré como hacer el seguimiento al trámite."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:17:46",
+      "emisor": "Cliente",
+      "mensaje": "de acuerdo,"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:17:46",
+      "emisor": "Cliente",
+      "mensaje": "iniciemos"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:18:39",
+      "emisor": "Agente",
+      "mensaje": "Christian  Muy bien."
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:19:14",
+      "emisor": "Cliente",
+      "mensaje": "si"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:19:15",
+      "emisor": "Cliente",
+      "mensaje": "ya"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:19:16",
+      "emisor": "Cliente",
+      "mensaje": "ya"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:19:22",
+      "emisor": "Cliente",
+      "mensaje": "listo, te estoy siguiendo"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:20:42",
+      "emisor": "Cliente",
+      "mensaje": "ok"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:21:49",
+      "emisor": "Cliente",
+      "mensaje": "no, gracias a esperar no mas arreglen o corrigan el bug que origino esta situacion gracias"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:22:12",
+      "emisor": "Cliente",
+      "mensaje": "ok"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:22:21",
+      "emisor": "Cliente",
+      "mensaje": "gracias"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:22:35",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimado José, si tienes alguna otra consulta, no dudes en escribirnos a este canal de atención exclusiva. Te brindaremos el servicio y soporte personalizado resolviendo tus consultas o inquietudes. ¡Que tengas un excelente día!"
+    },
+    {
+      "fecha": "04/02/25",
+      "hora": "11:22:40",
+      "emisor": "Agente",
+      "mensaje": "Christian  En base a tu experiencia con el Canal Exclusivo de Prima AFP, ¿qué tan probable es que recomiendes a Prima AFP a un familiar, amigo o colega? Donde 0 significa \"Definitivamente NO lo recomendaría\" y 10 significa \" Definitivamente SÍ lo recomendaría\""
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "si por supuesto que cuento con disponibilidad, es una cuenta de aporte voluntario",
+    "solucion_agente": "Christian  Template: Hola José , bienvenido a Prima AFP, hemos identificado que te contactaste fuera de nuestro horario de atención. ¿en qué te puedo ayudar el día de hoy?",
+    "frases_frustracion": [],
+    "frases_empatia": [
+      "Christian  Template: Hola José , bienvenido a Prima AFP, hemos identificado que te contactaste fuera de nuestro horario de atención. ¿en qué te puedo ayudar el día de hoy?",
+      "Christian  Estimado José, ¿cuentas con disponibilidad para poder comunicarme contigo por este medio? de esa forma podría ayudarte en linea."
+    ],
+    "saludo_inicial_agente": "Christian  Template: Hola José , bienvenido a Prima AFP, hemos identificado que te contactaste fuera de nuestro horario de atención. ¿en qué te puedo ayudar el día de hoy?",
+    "despedida_agente": "Christian  Estimado José, si tienes alguna otra consulta, no dudes en escribirnos a este canal de atención exclusiva. Te brindaremos el servicio y soporte personalizado resolviendo tus consultas o inquietudes. ¡Que tengas un excelente día!",
+    "tiempo_primera_respuesta": "-76 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 0,
+    "hubo_llamada": true,
+    "se_resolvio": "Sí",
+    "duracion_total": "778 minutos",
+    "total_mensajes": 86,
+    "mensajes_cliente": 29,
+    "mensajes_agente": 28
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 4,
+      "etiqueta": "Bueno"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 4,
+      "etiqueta": "Bueno"
+    },
+    "feedback": "Has acompañado al afiliado de forma muy cercana durante todo el proceso, mostrando paciencia ante las múltiples reconexiones y guiándolo paso a paso hasta completar el trámite. La disposición para insistir con llamadas, mantener la ventana activa y continuar la asistencia incluso ante fallas repetidas es un punto muy positivo. Para mejorar, sería útil incluir expresiones explícitas que reconozcan la incomodidad del afiliado, sobre todo cuando menciona el bug y la urgencia de su trámite. Frases como “comprendo que puede ser frustrante atravesar estos errores, gracias por su paciencia” ayudan a aumentar la percepción de apoyo emocional. También sería valioso brindar una disculpa por las fallas del sistema, lo cual complementaría la guía técnica con un cierre más empático."
+  }
+}

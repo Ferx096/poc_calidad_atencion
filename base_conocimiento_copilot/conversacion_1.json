@@ -1,0 +1,458 @@
+{
+  "id": 1,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "Arbulu 🙏🏽☀️🥰 Rocio",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "51965393267",
+      "first_name": "Rocio",
+      "last_name": "Arbulu 🙏🏽☀️🥰"
+    },
+    "agente_principal": "Christian Pérez",
+    "agente_email": "cperez@prima.com.pe"
+  },
+  "fecha_conversacion": "25/09/25",
+  "conversacion": [
+    {
+      "fecha": "25/09/25",
+      "hora": "09:24:18",
+      "emisor": "Cliente",
+      "mensaje": "dias"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:24:51",
+      "emisor": "Cliente",
+      "mensaje": "ok"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:25:40",
+      "emisor": "Agente",
+      "mensaje": "Christian  Hola Rocío, bienvenida al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:25:57",
+      "emisor": "Cliente",
+      "mensaje": "hola Christian"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:26:00",
+      "emisor": "Cliente",
+      "mensaje": "lo mismo de ayer"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:26:12",
+      "emisor": "Cliente",
+      "mensaje": "necesito hacer el trámite"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:26:19",
+      "emisor": "Cliente",
+      "mensaje": "en la noche estaba igual y hoy por la mañana"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:26:28",
+      "emisor": "Cliente",
+      "mensaje": "no se arregla y yo necesito hacerlo por favor"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:26:57",
+      "emisor": "Cliente",
+      "mensaje": "ayer me llamaron de Habitat y me ofrceieron cambiarme y que ellos me ayudaban a hacer le tramite"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:27:06",
+      "emisor": "Cliente",
+      "mensaje": "en Prima ni si quiera funciona la web"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:27:10",
+      "emisor": "Agente",
+      "mensaje": "Christian  Rocío ¿me podrías indicar el nombre del trámite que estás eligiendo por favor?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:27:16",
+      "emisor": "Cliente",
+      "mensaje": "necesito me ayuden"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:27:28",
+      "emisor": "Cliente",
+      "mensaje": "Evaluación y Calificación de Invalidez - SEYCI para afiliado"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:27:43",
+      "emisor": "Cliente",
+      "mensaje": "se pierde lo que haces, lo peor es qu eni se puede grabar"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:28:22",
+      "emisor": "Agente",
+      "mensaje": "Christian  Permíteme un segundo por favor, voy a hacer unas validaciones."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:28:58",
+      "emisor": "Cliente",
+      "mensaje": "por favor y alguna solución que me den hoy"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:32:04",
+      "emisor": "Agente",
+      "mensaje": "Christian  En estos momentos la web está congestionada, lo acabo de validar, en todo caso Rocío, indícame una hora por la tarde para poder comunicarnos contigo y ayudarte."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:32:18",
+      "emisor": "Agente",
+      "mensaje": "Christian  Yo mismo te voy a llamar."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:32:35",
+      "emisor": "Cliente",
+      "mensaje": "pero no entiendo, si está congetionada me podrán ayudar?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:32:39",
+      "emisor": "Cliente",
+      "mensaje": "esa no es la razón"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:32:45",
+      "emisor": "Cliente",
+      "mensaje": "ayer yo lo he intentado tarde en la noche"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:33:02",
+      "emisor": "Cliente",
+      "mensaje": "varias veces en el dia, no puede estar todo el dia congetsionadfa"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:33:07",
+      "emisor": "Cliente",
+      "mensaje": "yo puedo ahora"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:33:32",
+      "emisor": "Agente",
+      "mensaje": "Christian  En caso validemos en linea que no se puede ingresar, te daré una alternativa para ingresar el trámite desde otra ruta"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:34:03",
+      "emisor": "Agente",
+      "mensaje": "Christian  En estos momentos no se va a poder porque toda la web está saturada"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:34:05",
+      "emisor": "Cliente",
+      "mensaje": "ok, me puedes llamar en 10 minutos?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:34:18",
+      "emisor": "Cliente",
+      "mensaje": "pero esta asi todo el dia"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:34:22",
+      "emisor": "Agente",
+      "mensaje": "Christian  hay miles de personas ingresando al mismo tiempo, eso satura el servidor"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:34:31",
+      "emisor": "Cliente",
+      "mensaje": "no me digan cosas que no son... a las 10pm tambien esta saturada?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:34:37",
+      "emisor": "Agente",
+      "mensaje": "Christian  Tiene que ser después del medio día"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:34:46",
+      "emisor": "Cliente",
+      "mensaje": "entonces tienne un servidor que no sirve"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:35:12",
+      "emisor": "Cliente",
+      "mensaje": "pero te digo que en la noche no se puede, yo estoy con invalidez y no puedo a cualquier hora.. que molesto esto de verdad"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:35:22",
+      "emisor": "Agente",
+      "mensaje": "Christian  Nuestra intención es ayudarte, por eso te estamos dando alternativas de contacto Rocío."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:35:33",
+      "emisor": "Cliente",
+      "mensaje": "las que uds pueden, yo no"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:35:41",
+      "emisor": "Cliente",
+      "mensaje": "a las 3.15 pm podría"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:35:54",
+      "emisor": "Agente",
+      "mensaje": "Christian  Si no podemos ingresarlo por la ruta regular, lo haremos de otra manera, por eso necesito hacerlo por la tarde contigo en linea."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:36:04",
+      "emisor": "Cliente",
+      "mensaje": "cuanto va a tardar?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:36:30",
+      "emisor": "Cliente",
+      "mensaje": "disculpa que est emolesta, pero encima que esta la rentabilidad como está no les funciona la web"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:37:12",
+      "emisor": "Cliente",
+      "mensaje": "a las 3pm regreso de una cita médica , pero debo acabar antes de las 4pm, cuanto tarda?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:37:42",
+      "emisor": "Agente",
+      "mensaje": "Christian  El trámite se llama \"Trámite Asistido Con Biometría\" y se ingresa como alternativa cuando no se puede ingresar un trámite por la ruta regular. Ahí adjuntarás una imagen de tu DNI y el mensaje de error que nos enviaste para adjuntarlo como evidencia."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:38:08",
+      "emisor": "Agente",
+      "mensaje": "Christian  Máximo 30 min, pero nosotros estamos hasta las 6 pm, hasta esa hora puedes escribirnos"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:38:18",
+      "emisor": "Cliente",
+      "mensaje": "sé que es largo el tramite de invalidez"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:38:27",
+      "emisor": "Cliente",
+      "mensaje": "ok, a las 3.15 me puedes llamar por favor?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:38:34",
+      "emisor": "Agente",
+      "mensaje": "Christian  Si valido que la web se descongestiona antes te escribo y vemos la opción de hacerlo antes ¿te parece?"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:38:44",
+      "emisor": "Cliente",
+      "mensaje": "tengo muchos PDF que adjuntar"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:38:51",
+      "emisor": "Cliente",
+      "mensaje": "es que etsoy en el medico"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:39:02",
+      "emisor": "Cliente",
+      "mensaje": "pero igual me escribes para ver si ya salí"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:39:08",
+      "emisor": "Agente",
+      "mensaje": "Christian  entonces te llamo 3:15 no te preocupes."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:39:11",
+      "emisor": "Cliente",
+      "mensaje": "son varios informes que debo subir a la web"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:39:23",
+      "emisor": "Cliente",
+      "mensaje": "ok, gracias, espero tu llamada"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:39:35",
+      "emisor": "Agente",
+      "mensaje": "Christian  Lo importante es ingresar el trámite, luego puedes ir adjuntando los pdf con calma"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:39:50",
+      "emisor": "Cliente",
+      "mensaje": "es que yo ingreo"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:39:56",
+      "emisor": "Cliente",
+      "mensaje": "y los pdf son parte del sustento"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:40:20",
+      "emisor": "Cliente",
+      "mensaje": "sin esos documentos no hay tramite y no te deja grabar"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:40:33",
+      "emisor": "Cliente",
+      "mensaje": "es reconta mala la web"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:40:35",
+      "emisor": "Agente",
+      "mensaje": "Christian  si claro, pero en la ruta alternativa no es necesario que los adjuntes para que el trámite se guarde. A las 3:15 te explico más a detalle."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:41:15",
+      "emisor": "Cliente",
+      "mensaje": "ok, la cosa es que se haga pronto, con todo, con PDF y todo.. estoy en una situacion complicada en este momento con la trombosis,"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:41:27",
+      "emisor": "Cliente",
+      "mensaje": "gracias, espero tu llamada"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "09:41:38",
+      "emisor": "Agente",
+      "mensaje": "Christian  Pierda cuidado, la llamo a las 3:15. Gracias por su comprensión."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "15:04:49",
+      "emisor": "Agente",
+      "mensaje": "Christian  Hola Rocío, buenas tardes, quedo a la espera de que me valides si puedo llamarte."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "15:13:26",
+      "emisor": "Cliente",
+      "mensaje": "Hola Christian"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "15:13:29",
+      "emisor": "Cliente",
+      "mensaje": "estoy lista para la llamada"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "15:13:49",
+      "emisor": "Agente",
+      "mensaje": "Christian  Bien, en un minuto la llamo."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "15:41:36",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimada Rocío, según lo conversado, hemos logrado ingresar su trámite asistido con biometría, el cual pasará por un especialista para que termine la atención con usted. Recuerde hacer el seguimiento a través de la opción \"Mis trámites\" - \"Estado de mis trámites\"."
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "15:42:02",
+      "emisor": "Agente",
+      "mensaje": "Christian  Fue un gusto poder atenderla. Cualquier duda que tengas nos escribes por favor para poder ayudarte. Antes de finalizar te enviaré una breve encuesta para que califiques la calidad de mi atención. ¡Que tengas un excelente día!"
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "15:42:19",
+      "emisor": "Agente",
+      "mensaje": "Christian  En base a tu experiencia con el Canal Exclusivo de Prima AFP, ¿qué tan probable es que recomiendes a Prima AFP a un familiar, amigo o colega? Donde 1 significa \"Definitivamente NO lo recomendaría\" y 10 significa \" Definitivamente SÍ lo recomendaría\""
+    },
+    {
+      "fecha": "25/09/25",
+      "hora": "15:45:11",
+      "emisor": "Agente",
+      "mensaje": "Christian  En base a tu experiencia con el Canal Exclusivo de Prima AFP, ¿qué tan probable es que recomiendes a Prima AFP a un familiar, amigo o colega? Donde 1 significa \"Definitivamente NO lo recomendaría\" y 10 significa \" Definitivamente SÍ lo recomendaría\""
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "necesito hacer el trámite",
+    "solucion_agente": "Christian  Hola Rocío, bienvenida al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+    "frases_frustracion": [
+      "pero no entiendo, si está congetionada me podrán ayudar?",
+      "entonces tienne un servidor que no sirve",
+      "pero te digo que en la noche no se puede, yo estoy con invalidez y no puedo a cualquier hora.. que molesto esto de verdad"
+    ],
+    "frases_empatia": [
+      "Christian  Hola Rocío, bienvenida al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+      "Christian  Permíteme un segundo por favor, voy a hacer unas validaciones.",
+      "Christian  En estos momentos la web está congestionada, lo acabo de validar, en todo caso Rocío, indícame una hora por la tarde para poder comunicarnos contigo y ayudarte."
+    ],
+    "saludo_inicial_agente": "Christian  Hola Rocío, bienvenida al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+    "despedida_agente": "Christian  Fue un gusto poder atenderla. Cualquier duda que tengas nos escribes por favor para poder ayudarte. Antes de finalizar te enviaré una breve encuesta para que califiques la calidad de mi atención. ¡Que tengas un excelente día!",
+    "tiempo_primera_respuesta": "1 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 0,
+    "hubo_llamada": true,
+    "se_resolvio": "Sí",
+    "duracion_total": "389 minutos",
+    "total_mensajes": 77,
+    "mensajes_cliente": 43,
+    "mensajes_agente": 24
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 4,
+      "etiqueta": "Bueno"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 5,
+      "etiqueta": "Excelente",
+      "comentario": null
+    },
+    "feedback": "Has demostrado empatía y profesionalismo en tu atención, validando emociones y ofreciendo alternativas claras. Para seguir mejorando, te sugiero reforzar la escucha activa ante situaciones de frustración y pedir disculpas explícitas por los inconvenientes (ej: \"entiendo la preocupación...\"). Además, confirma siempre que el afiliado comprendió los siguientes pasos antes de cerrar la conversación."
+  }
+}

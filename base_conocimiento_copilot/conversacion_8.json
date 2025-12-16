@@ -1,0 +1,315 @@
+{
+  "id": 8,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "UNKNOWN Marce",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "56934185856",
+      "first_name": "Marce"
+    },
+    "agente_principal": "Brani Morales",
+    "agente_email": "pmartinez@prima.com.pe"
+  },
+  "fecha_conversacion": "14/11/25",
+  "conversacion": [
+    {
+      "fecha": "14/11/25",
+      "hora": "14:30:09",
+      "emisor": "Agente",
+      "mensaje": "Brani  Hola Marcelo, gracias por escribirnos, soy Brani Morales tu Asesora Exclusiva en PRIMA AFP. Permíteme verificar tu trámite un momento por favor"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "14:55:56",
+      "emisor": "Agente",
+      "mensaje": "Brani  Marcelo, no se ha validado tu trámite, por favor envíame el número de documento de identidad que solicitaste cambiar."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "15:48:41",
+      "emisor": "Agente",
+      "mensaje": "Brani  Marcelo, quedo atenta a tu información para poder asesorarte."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "15:58:13",
+      "emisor": "Cliente",
+      "mensaje": "Este es el nuevo número. 45005421"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:03:49",
+      "emisor": "Agente",
+      "mensaje": "Brani  Marcelo, el cambio no se ha realizado, indícame por favor si tienes disponibiolidad ahora para realizar una reunión virtual y poderte guiar, debes adjuntar el PDF de tu documento."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:06:05",
+      "emisor": "Cliente",
+      "mensaje": "Pero eso ya lo hice en la página. Donde tengo que adjuntar el PDF?"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:06:41",
+      "emisor": "Agente",
+      "mensaje": "Brani  Por favor me indicas si puedo guiarte al registro"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:08:22",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:12:44",
+      "emisor": "Agente",
+      "mensaje": "Brani  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:13:20",
+      "emisor": "Agente",
+      "mensaje": "Brani  Por favor ingresa al enlace y activa tu micrófono para atender mi llamada"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:16:34",
+      "emisor": "Agente",
+      "mensaje": "Brani  Marcelo, me comentas cuando estés disponible"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:16:45",
+      "emisor": "Cliente",
+      "mensaje": "Ya hice click"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:16:55",
+      "emisor": "Cliente",
+      "mensaje": "Lo que no entiendo es a qué me va a guiar"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:16:59",
+      "emisor": "Cliente",
+      "mensaje": "Yo ya hice el trámite"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:17:06",
+      "emisor": "Cliente",
+      "mensaje": "Estoy esperando la respuesta"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:17:09",
+      "emisor": "Agente",
+      "mensaje": "Brani  por favor me envias un print de pantalla, para hacele el seguimiento"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:17:28",
+      "emisor": "Cliente",
+      "mensaje": "A qué pantalla?"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:17:49",
+      "emisor": "Agente",
+      "mensaje": "Brani  Un especialista atenderá tu solicitud, y en el transcurso de la próxima semana se confirmará la actualización."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:18:04",
+      "emisor": "Agente",
+      "mensaje": "Brani  Por favor un print de pantalla a este canal."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:18:24",
+      "emisor": "Cliente",
+      "mensaje": "No le estoy entendiendo. De que canal"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:18:47",
+      "emisor": "Cliente",
+      "mensaje": "Ingresé la solicitud hace una semana."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:19:01",
+      "emisor": "Cliente",
+      "mensaje": "Decía que en 7 días hábiles estaría disponible"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:19:10",
+      "emisor": "Agente",
+      "mensaje": "Brani  este canal de Whats App, es Atención para el Segmento Exclusivo al cual tu perteneces, yo soy tu Asesora y realizaré el seguimiento a tu caso."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:19:32",
+      "emisor": "Cliente",
+      "mensaje": "Y orínt de que pantalla necesita"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:20:15",
+      "emisor": "Agente",
+      "mensaje": "Brani  Te puedo llamar para poder ayudarte a registrar un nuevo trámite, tu solicitud no ha sido validada."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:20:48",
+      "emisor": "Cliente",
+      "mensaje": "Tengo que hacer lo mismo otra vez?"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:21:12",
+      "emisor": "Agente",
+      "mensaje": "Brani  Correcto, hay que registrar la actualización adjuntando un PDF de tu documento."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:21:35",
+      "emisor": "Cliente",
+      "mensaje": "En la página de prima?"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:22:00",
+      "emisor": "Cliente",
+      "mensaje": "Déjeme las instrucciones por acá por favor. Hice click en el enlace pero nadie me atendió. Ahora ya no tengo riempp"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:23:01",
+      "emisor": "Agente",
+      "mensaje": "Brani  si correcto, ACTUALIZAR DATOS PERSONALES – DENTRO DE LA AGENCIA VIRTUAL 1. Ingresa con tu DNI y tu contraseña a https://miespacio.prima.com.pe/bienvenido 2. En la esquina superior izquierda, da clic al círculo que tiene tus iniciales – “Mi perfil” 3. En la sección “Información Personal”, tendrás que elegir entre actualizar datos de contacto o personales. 4. Para modificar los datos, debes dar clic a la opción “Actualiza tus datos” (imagen de un lápiz escribiendo) 4. Se te enviará un código de seguridad a tu correo o celular (tú eliges) 5. Una vez ingresado el código podrás modificar el dato que necesites dando clic a “guardar” 6. Y Listo! Tus datos quedarán guardados en nuestro sistema."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:23:30",
+      "emisor": "Agente",
+      "mensaje": "Brani  Por favor una vez que registras, me indicas para poderle hacer el seguimiento a tu solicitud."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:24:53",
+      "emisor": "Agente",
+      "mensaje": "Brani  Actualmente, tienes registrado tu Pasaporte indicado líneas arriba P07459949"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:26:38",
+      "emisor": "Cliente",
+      "mensaje": "Esto ya lo hice hace una semana"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:26:45",
+      "emisor": "Cliente",
+      "mensaje": "Lo tengo que hacer todo de nuevo?"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:29:31",
+      "emisor": "Agente",
+      "mensaje": "Brani  Bien, si ya realizaste el registro, debes ingresar al trámite de requerimiento para que un especialista gestione el cambio. Debes registrar un trámite asistido con biometría. 1.- ingresa con tu DNI y tu contraseña a https://miespacio.prima.com.pe/bienvenido • Ve a la sección de Mis trámites y selecciona Nueva Solicitud. • Si el trámite es para ti selecciona Trámite Personal, si lo haces a nombre de otro afiliado Selecciona Un trámite para otro afiliado Prima AFP. • En el buscador escribe el trámite que vas a realizar y hazle clic. Trámite asistido con biometría. No olvidar mencionar en el campo de notas el detalla de la solcitud • Luego, lee la información del trámite, adjunta los documentos solicitados (DNI y voucher con el número de cuenta en formato PDF) , luego pasarás una breve validación facial a través de la cámara, sigue los pasos y ¡Listo!"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:29:56",
+      "emisor": "Agente",
+      "mensaje": "Brani  Me indicas por favor cuando realices este trámite para poderle hacer el seguimiento."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:33:52",
+      "emisor": "Cliente",
+      "mensaje": "Cuál es el nombre del trámite que tengo que ingresar en el buscador"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:39:47",
+      "emisor": "Agente",
+      "mensaje": "Brani  *Trámite asistido con biometría*"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:57:34",
+      "emisor": "Cliente",
+      "mensaje": "Lo he intentado unas 10 veces y no me funciona"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "16:57:55",
+      "emisor": "Cliente",
+      "mensaje": "Se detiene en este paso y no muestra la imagen de mi cara para hacer la validación"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "17:09:39",
+      "emisor": "Agente",
+      "mensaje": "Brani  Por favor siempre de Google crome, buena conectividad, solo tienes tres intentos de lo contrario se bloqueará. *Permitir cámara* y mirar directamente, sin lentes, debes estar igual que tu documento de identidad."
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "17:51:12",
+      "emisor": "Agente",
+      "mensaje": "Brani  Marcelo, me escribes si requieres asesoría, agendamos una reunión virtual el día lunes. Quedo atenta, cualquier otra consulta no dudes en escribirme. Que tengas buenas tardes"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "17:53:29",
+      "emisor": "Agente",
+      "mensaje": "Paola  ¡Hola! Te damos la bienvenida al canal de *Prima AFP Exclusive*"
+    },
+    {
+      "fecha": "14/11/25",
+      "hora": "17:53:29",
+      "emisor": "Agente",
+      "mensaje": "Paola  Para comenzar, por favor identifícate con tu documento."
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "Este es el nuevo número. 45005421",
+    "solucion_agente": "Brani  Hola Marcelo, gracias por escribirnos, soy Brani Morales tu Asesora Exclusiva en PRIMA AFP. Permíteme verificar tu trámite un momento por favor",
+    "frases_frustracion": [
+      "Lo que no entiendo es a qué me va a guiar"
+    ],
+    "frases_empatia": [
+      "Brani  Hola Marcelo, gracias por escribirnos, soy Brani Morales tu Asesora Exclusiva en PRIMA AFP. Permíteme verificar tu trámite un momento por favor",
+      "Brani  Te puedo llamar para poder ayudarte a registrar un nuevo trámite, tu solicitud no ha sido validada."
+    ],
+    "saludo_inicial_agente": "Brani  Hola Marcelo, gracias por escribirnos, soy Brani Morales tu Asesora Exclusiva en PRIMA AFP. Permíteme verificar tu trámite un momento por favor",
+    "despedida_agente": null,
+    "tiempo_primera_respuesta": "-88 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 6,
+    "hubo_llamada": true,
+    "se_resolvio": "Sí",
+    "duracion_total": "216 minutos",
+    "total_mensajes": 50,
+    "mensajes_cliente": 20,
+    "mensajes_agente": 24
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 3,
+      "etiqueta": "Aceptable"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 3,
+      "etiqueta": "Aceptable"
+    },
+    "feedback": "Has mantenido disposición para ayudar, respondiendo cada consulta con detalle y ofreciendo alternativas como llamada, guía paso a paso y seguimiento del caso. Esto contribuye a que el afiliado sienta acompañamiento. Para mejorar, sería importante validar explícitamente la confusión del usuario, especialmente cuando manifiesta no entender por qué debe repetir el trámite o qué pantalla debe enviar. También ayudaría usar frases aclaratorias más sencillas, asegurándote de que cada instrucción quede comprendida antes de avanzar. Finalmente, incorporar expresiones como “entiendo que puede ser frustrante repetir procesos, gracias por su paciencia” podría mejorar la cercanía emocional."
+  }
+}

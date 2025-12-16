@@ -1,0 +1,109 @@
+{
+  "id": 5,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "Franco Benites Tester",
+      "channel_id": "primaafp-webchat-null-",
+      "platform_contact_id": "primaafp_test_chat-",
+      "first_name": "Tester",
+      "last_name": "Franco Benites"
+    },
+    "agente_principal": null,
+    "agente_email": null
+  },
+  "fecha_conversacion": "14/04/25",
+  "conversacion": [
+    {
+      "fecha": "14/04/25",
+      "hora": "17:55:17",
+      "emisor": "Cliente",
+      "mensaje": "Consultas Asesoría Bot ¡Hola! 👋 Te damos la bienvenida al canal exclusivo de *Prima AFP*"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "17:56:03",
+      "emisor": "Cliente",
+      "mensaje": "Consultas Asesoría Bot ¡Hola! 👋 Te damos la bienvenida al canal exclusivo de *Prima AFP*"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "17:57:17",
+      "emisor": "Cliente",
+      "mensaje": "Consultas Asesoría @reset_user"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "17:57:21",
+      "emisor": "Cliente",
+      "mensaje": "@reset_user"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "17:57:45",
+      "emisor": "Cliente",
+      "mensaje": "@reset_user"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "17:57:49",
+      "emisor": "Cliente",
+      "mensaje": "@reset_user"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "17:58:42",
+      "emisor": "Cliente",
+      "mensaje": "@reset_user"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "17:58:45",
+      "emisor": "Cliente",
+      "mensaje": "@reset_user"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "18:00:49",
+      "emisor": "Cliente",
+      "mensaje": "@reset_user"
+    },
+    {
+      "fecha": "14/04/25",
+      "hora": "18:00:52",
+      "emisor": "Cliente",
+      "mensaje": "@reset_user"
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "Consultas Asesoría Bot ¡Hola! 👋 Te damos la bienvenida al canal exclusivo de *Prima AFP*",
+    "solucion_agente": null,
+    "frases_frustracion": [],
+    "frases_empatia": [],
+    "saludo_inicial_agente": null,
+    "despedida_agente": null,
+    "tiempo_primera_respuesta": null,
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 0,
+    "hubo_llamada": false,
+    "se_resolvio": "En proceso",
+    "duracion_total": "-1 minutos",
+    "total_mensajes": 118,
+    "mensajes_cliente": 10,
+    "mensajes_agente": 0
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 4,
+      "etiqueta": "Bueno"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 5,
+      "etiqueta": "Excelente",
+      "comentario": null
+    },
+    "feedback":"Has mostrado un acompañamiento constante, explicando cada paso con claridad y ofreciendo alternativas precisas según lo que el afiliado necesitaba. La conversación mantiene un trato amable, personalizado y con buena disponibilidad para resolver nuevas consultas. Para reforzar aún más la experiencia del afiliado, sería útil incluir validaciones emocionales en los momentos en que el afiliado expresa incertidumbre o preocupación, por ejemplo cuando duda sobre si el documento será aceptado o cuando menciona rechazos previos. Frases como “entiendo por qué esto genera dudas, vamos a revisarlo juntos” ayudan a transmitir mayor contención. También podría sumarse una breve confirmación de comprensión antes de pasar al siguiente punto, sobre todo cuando la información es extensa o técnica."
+
+  }
+}

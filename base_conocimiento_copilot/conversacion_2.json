@@ -1,0 +1,284 @@
+{
+  "id": 2,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "Blanco Yvette",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "51997646651",
+      "first_name": "Yvette",
+      "last_name": "Blanco"
+    },
+    "agente_principal": "Brani Morales",
+    "agente_email": "branijmorales@prima.com.pe"
+  },
+  "fecha_conversacion": "17/11/25",
+  "conversacion": [
+    {
+      "fecha": "17/11/25",
+      "hora": "09:34:01",
+      "emisor": "Cliente",
+      "mensaje": "Quiero conversar con mi asesora"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:35:06",
+      "emisor": "Cliente",
+      "mensaje": "Hola Brain Buenos días"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:36:01",
+      "emisor": "Cliente",
+      "mensaje": "Hola?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:36:53",
+      "emisor": "Cliente",
+      "mensaje": "Hola?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:39:02",
+      "emisor": "Cliente",
+      "mensaje": "Hola?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:43:17",
+      "emisor": "Cliente",
+      "mensaje": "Hola?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:43:23",
+      "emisor": "Cliente",
+      "mensaje": "Consultas rápidas"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:43:47",
+      "emisor": "Cliente",
+      "mensaje": "Hola?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:57:30",
+      "emisor": "Agente",
+      "mensaje": "Brani  Hola Yvette, gracias por escribirnos a este tu canal de Atención Exclusiva. ¿tienes alguna consulta sobre tu fondo de pensiones en la que pueda asesorarte?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:57:58",
+      "emisor": "Cliente",
+      "mensaje": "Hola Brani Buenos días"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:58:41",
+      "emisor": "Cliente",
+      "mensaje": "Que bueno que me escribiste porque estaba a punto , con mucha pena de enviar un reclamo a través del libro de Reclamaciones"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:59:08",
+      "emisor": "Cliente",
+      "mensaje": "Hoy he intentado ingresar mi solicitud para el 8avo retiro"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:59:21",
+      "emisor": "Cliente",
+      "mensaje": "Y a pesar que he colocado todos mis datos correctos"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "09:59:53",
+      "emisor": "Cliente",
+      "mensaje": "El sistema me ha contestado que “ el sistema se está actualizando , vuelva a intentar “"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:00:29",
+      "emisor": "Cliente",
+      "mensaje": "He vuelto a intentar y ahora me dice , “ que me quede sin intentos para validar mi identidad “ que lo haga mañana"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:00:39",
+      "emisor": "Cliente",
+      "mensaje": "De verdad me parece una falta de respeto"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:00:51",
+      "emisor": "Cliente",
+      "mensaje": "Me podrías ayudar por favor ?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:05:48",
+      "emisor": "Agente",
+      "mensaje": "Brani  Ivette, permíteme revisar en el sistema para poder asesorarte, en este momento el sistema se encuentra intermitente. Verifico que tu último número de DNI termina en *9*, hoy y mañana te corresponde tu registro de retiro de las 47UIT."
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:06:01",
+      "emisor": "Agente",
+      "mensaje": "Brani"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:08:11",
+      "emisor": "Cliente",
+      "mensaje": "Coloque todo correcto"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:10:24",
+      "emisor": "Agente",
+      "mensaje": "Brani  ¿tu código verificador de tu DNI también es 9?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:11:21",
+      "emisor": "Cliente",
+      "mensaje": "Pero me decía que vuelva a intentar, espere unos minutos y ahora me dice que debo hacerlo mañana"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:11:28",
+      "emisor": "Cliente",
+      "mensaje": "Si"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:11:34",
+      "emisor": "Cliente",
+      "mensaje": "Mi código es 9"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:12:51",
+      "emisor": "Agente",
+      "mensaje": "Brani  La clave de la agencia virtual, donde ingresar a revisar tu fondo y realizar trámites, tiene alguno de estos dígitos?, #, $, %, &, ?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:13:17",
+      "emisor": "Cliente",
+      "mensaje": "Tiene @"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:13:19",
+      "emisor": "Agente",
+      "mensaje": "Brani  De tenerlos, debes de actualizar tu clave web, verifica tu información"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:13:34",
+      "emisor": "Agente",
+      "mensaje": "Brani  Es importante que mantengas tus datos de contacto actualizados. Puedes revisar y/o actualizar tus datos en misdatos.prima.com.pe"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:13:46",
+      "emisor": "Cliente",
+      "mensaje": "Estimada Brani"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:13:53",
+      "emisor": "Cliente",
+      "mensaje": "Mis datos están actualizados"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:14:10",
+      "emisor": "Cliente",
+      "mensaje": "Porque interdiario entro a la agencia virtual a ver mi fondo"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:14:33",
+      "emisor": "Cliente",
+      "mensaje": "Y siempre uso la clave"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:14:39",
+      "emisor": "Agente",
+      "mensaje": "Brani  Si todo está conforme, podemos realizar una reunión virtual, te comparto el enlace, tienes unos minutos ahora?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:14:47",
+      "emisor": "Cliente",
+      "mensaje": "Si"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:16:47",
+      "emisor": "Cliente",
+      "mensaje": "Por zoom? Por Teams ? Por wsp?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:17:04",
+      "emisor": "Agente",
+      "mensaje": "Brani  https://teams.microsoft.com/l/meetup- join/19%3ameeting_N2U4ZGNlMzUtZjE4My00OGNiLTlkZWEtZDVh ZGIyOWU1YjQ4%40thread.v2/0? context=%7b%22Tid%22%3a%224ce0a5ca-a79f-45a5-91a5- 4f396a4cda65%22%2c%22Oid%22%3a%2285bb9575-ff8f-4e40- 85cd-f95985996c8d%22%7d"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:18:40",
+      "emisor": "Agente",
+      "mensaje": "Brani  https://miespacio.prima.com.pe/bienvenido"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:31:44",
+      "emisor": "Cliente",
+      "mensaje": "Muchas gracias por tu ayuda Brani , quedo atenta"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "10:49:09",
+      "emisor": "Agente",
+      "mensaje": "Brani  Bien Ivette, hemos actualizado tu clave web de la agencia virtual, tus datos están correctos. Valida también tu conectividad. Tenemos información de intermitencias en el canal de registro de retiro. Por favor intenta mañana, ya que te sale el mensaje, que has agotado tus intentos. Estaré al pendiente por si tenemos alguna información para comunicarte."
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "Quiero conversar con mi asesora",
+    "solucion_agente": "Brani  Hola Yvette, gracias por escribirnos a este tu canal de Atención Exclusiva. ¿tienes alguna consulta sobre tu fondo de pensiones en la que pueda asesorarte?",
+    "frases_frustracion": [],
+    "frases_empatia": [
+      "Brani  Ivette, permíteme revisar en el sistema para poder asesorarte, en este momento el sistema se encuentra intermitente. Verifico que tu último número de DNI termina en *9*, hoy y mañana te corresponde tu registro de retiro de las 47UIT."
+    ],
+    "saludo_inicial_agente": "Brani  Hola Yvette, gracias por escribirnos a este tu canal de Atención Exclusiva. ¿tienes alguna consulta sobre tu fondo de pensiones en la que pueda asesorarte?",
+    "despedida_agente": null,
+    "tiempo_primera_respuesta": "23 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 1,
+    "hubo_llamada": false,
+    "se_resolvio": "Sí",
+    "duracion_total": "75 minutos",
+    "total_mensajes": 50,
+    "mensajes_cliente": 28,
+    "mensajes_agente": 11
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 4,
+      "etiqueta": "Bueno"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 3,
+      "etiqueta": "Aceptable",
+      "comentario": null
+    },
+    "feedback":"Has mantenido un tono cordial y ofreciste soluciones, lo cual genera confianza. Para seguir mejorando, valida la emoción del afiliado ante su frustración y pide disculpas explícitas por la demora en responder (ej.: “Lamento la espera, gracias por su paciencia”). Además, confirma que el afiliado comprendió los pasos antes de cerrar (ej.: “¿Le queda claro el procedimiento?”)."
+  }
+}

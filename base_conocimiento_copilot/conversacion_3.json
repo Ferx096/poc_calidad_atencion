@@ -1,0 +1,446 @@
+{
+  "id": 3,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "Garcia P",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "51998233427",
+      "first_name": "P",
+      "last_name": "Garcia"
+    },
+    "agente_principal": "Brani Morales",
+    "agente_email": "branijmorales@prima.com.pe"
+  },
+  "fecha_conversacion": "04/11/25",
+  "conversacion": [
+    {
+      "fecha": "04/11/25",
+      "hora": "10:43:02",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:43:13",
+      "emisor": "Cliente",
+      "mensaje": "Me podria llamar x favor"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:45:50",
+      "emisor": "Agente",
+      "mensaje": "Brani  Hola Patricia, gracias por escribirnos a este tu canal de atención exclusiva. ¿tienes alguna consulta sobre tu fondo de pensiones en la que pueda asesorarte?"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:51:08",
+      "emisor": "Cliente",
+      "mensaje": "Si"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:51:18",
+      "emisor": "Cliente",
+      "mensaje": "Podria llamarme"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:51:56",
+      "emisor": "Cliente",
+      "mensaje": "Hola"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:52:17",
+      "emisor": "Agente",
+      "mensaje": "Brani  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:53:35",
+      "emisor": "Agente",
+      "mensaje": "Brani  https://retiro.prima.com.pe/login"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:54:13",
+      "emisor": "Agente",
+      "mensaje": "Brani  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:54:36",
+      "emisor": "Cliente",
+      "mensaje": "Se corto"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:54:56",
+      "emisor": "Agente",
+      "mensaje": "Brani  por favor ingresa al enlace"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:55:23",
+      "emisor": "Cliente",
+      "mensaje": "Hola"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:56:08",
+      "emisor": "Agente",
+      "mensaje": "Brani  https://www.prima.com.pe/public-zone/"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:56:19",
+      "emisor": "Agente",
+      "mensaje": "Brani  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:58:49",
+      "emisor": "Agente",
+      "mensaje": "Brani  Ingresa a Mi Agencia Virtual https://miespacio.prima.com.pe/bienvenido y selecciona la opción *¿No recuerdas tu contraseña?*."
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "10:59:35",
+      "emisor": "Cliente",
+      "mensaje": "Hola"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:00:02",
+      "emisor": "Agente",
+      "mensaje": "Brani  Por favor ingresa y actualiza tu contraseña"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:00:08",
+      "emisor": "Cliente",
+      "mensaje": "Hola"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:00:10",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:00:15",
+      "emisor": "Cliente",
+      "mensaje": "Me puedes llamar"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:00:33",
+      "emisor": "Agente",
+      "mensaje": "Brani  El agente te esta invitando a una llamada de voz! Haz click en el link para ingresar. 🤳 Al unirte, recuerda dar permisos a tu micrófono para que puedas hablar con el agente."
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:02:09",
+      "emisor": "Agente",
+      "mensaje": "Brani"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:02:26",
+      "emisor": "Agente",
+      "mensaje": "Brani"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:02:33",
+      "emisor": "Cliente",
+      "mensaje": "Si me pide un simbolo"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:02:39",
+      "emisor": "Cliente",
+      "mensaje": "Eso esta"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:02:49",
+      "emisor": "Agente",
+      "mensaje": "Brani  puede ser @"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:02:59",
+      "emisor": "Cliente",
+      "mensaje": "Ok"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:03:02",
+      "emisor": "Agente",
+      "mensaje": "Brani  no &%#$"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:04:39",
+      "emisor": "Cliente",
+      "mensaje": "Ya me dejo"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:04:50",
+      "emisor": "Cliente",
+      "mensaje": "Ahora fyi a iniciar sesion"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:05:15",
+      "emisor": "Cliente",
+      "mensaje": "Hola brani"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:05:17",
+      "emisor": "Agente",
+      "mensaje": "Brani  ¿ingresaste con tu nueva clave?"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:05:36",
+      "emisor": "Cliente",
+      "mensaje": "Estoy en eso"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:05:58",
+      "emisor": "Cliente",
+      "mensaje": "Si"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:06:01",
+      "emisor": "Agente",
+      "mensaje": "Brani  esa es tu nueva clave web para ingresar a la agencia virtual de PRIMA AFP , con ello puedes visualizar toda tu informción"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:06:12",
+      "emisor": "Agente",
+      "mensaje": "Brani  ahora puedes iniciar tu retiro de 4UIT https://retiro.prima.com.pe/"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:06:35",
+      "emisor": "Agente",
+      "mensaje": "Brani  ingresa tu DNI y tu código verificador y tu fecha de nacimiento"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:06:42",
+      "emisor": "Cliente",
+      "mensaje": "Cierro mi espacio prima e i greso a retiro"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:07:03",
+      "emisor": "Agente",
+      "mensaje": "Brani  si, desde este link , o también desde la página web"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:07:22",
+      "emisor": "Cliente",
+      "mensaje": "Solicitar"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:07:39",
+      "emisor": "Agente",
+      "mensaje": "Brani  si y vas registrando todos tus datos"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:08:39",
+      "emisor": "Cliente",
+      "mensaje": "Me sale esto"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:09:38",
+      "emisor": "Agente",
+      "mensaje": "Brani  Patricia, cual es tu código verificador, después que termina tu número de DNI ?"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:10:11",
+      "emisor": "Agente",
+      "mensaje": "Brani  DNI; 07972154 - 4"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:10:20",
+      "emisor": "Agente",
+      "mensaje": "Brani  Así está tu DNI?"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:10:21",
+      "emisor": "Cliente",
+      "mensaje": "Exacto"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:10:40",
+      "emisor": "Cliente",
+      "mensaje": "Correcto"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:10:59",
+      "emisor": "Agente",
+      "mensaje": "Brani  un momento por favor"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:11:12",
+      "emisor": "Cliente",
+      "mensaje": "Claro"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:14:49",
+      "emisor": "Agente",
+      "mensaje": "Brani  Patricia, verifcamos que por haber registrado anteriormente, tu acceso está restringido, se desbloquea dentro de 24 horas, mañana podrás hacer tu registro."
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:15:41",
+      "emisor": "Cliente",
+      "mensaje": "Pero yp llamo x eso no hice ningun intento este seria el 3ero y desde el primero aparecia asi que habia usado los intentos"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:15:48",
+      "emisor": "Cliente",
+      "mensaje": "Y solo tengo hoy"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:15:57",
+      "emisor": "Cliente",
+      "mensaje": "Mañana ya no corresponde a mi numero"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:16:08",
+      "emisor": "Cliente",
+      "mensaje": "Por eso estoy reclamando"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:16:24",
+      "emisor": "Agente",
+      "mensaje": "Brani"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:16:50",
+      "emisor": "Cliente",
+      "mensaje": "Osea mañana puedo hacerlo?"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:17:37",
+      "emisor": "Agente",
+      "mensaje": "Brani  Si para el registro 4 también se abrirá sin inconveniente, si la clave web no estaba actualizada no te permitía registrar tu solicitud de retiro. Pero para mañana puedes realizarlo también."
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:17:56",
+      "emisor": "Agente",
+      "mensaje": "Brani  Te comparto un video, por favor revisalo pasa a paso como puedes ingresar los datos."
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:18:10",
+      "emisor": "Agente",
+      "mensaje": "Brani  🎥 https://storage.googleapis.com/storage.botmaker.com/public/res/pri maafp/agents/20251104-fQekIBGqSIWEIIAbxmHcyvFcxJH2- BMU1V- MjAyNTEwMjItRkVMNEhHZ0lIclY0NkNkNUthTm90bkhsa25KMy1T OFFVWi1WMmhoZEhOQmNIQWdWbWxrWlc4Z01qQXlOUzB4TUM weU1TQg==.mp4"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:18:17",
+      "emisor": "Cliente",
+      "mensaje": "Ok brani gracias mañana lo intentare y cualquier cosa te llamo"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:18:41",
+      "emisor": "Cliente",
+      "mensaje": "Gracias"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:18:44",
+      "emisor": "Agente",
+      "mensaje": "Brani  Puedes intentar antes de las 6pm de hoy sino mañana, desde las 9:00 a 6: 00 pm"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:18:54",
+      "emisor": "Cliente",
+      "mensaje": "Perfecto"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:19:00",
+      "emisor": "Cliente",
+      "mensaje": "Graciad"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:19:27",
+      "emisor": "Agente",
+      "mensaje": "Brani  Me escribes si tienes algún inconveniente, en el primer registro si no ingresas para ayudarte. puedes contactarme por este medio cuando necesites alguna asesoría sobre tu fondo de pensiones. Estaré encantada de asesorarte en lo que necesites. ¡Que tengas un buen día!"
+    },
+    {
+      "fecha": "04/11/25",
+      "hora": "11:19:32",
+      "emisor": "Agente",
+      "mensaje": "Brani  En base a tu experiencia con el Canal Exclusivo de Prima AFP, ¿qué tan probable es que recomiendes a Prima AFP a un familiar, amigo o colega? Donde 1 significa \"Definitivamente NO lo recomendaría\" y 10 significa \" Definitivamente SÍ lo recomendaría\""
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "Me podria llamar x favor",
+    "solucion_agente": "Brani  Hola Patricia, gracias por escribirnos a este tu canal de atención exclusiva. ¿tienes alguna consulta sobre tu fondo de pensiones en la que pueda asesorarte?",
+    "frases_frustracion": [],
+    "frases_empatia": [
+      "Brani  Me escribes si tienes algún inconveniente, en el primer registro si no ingresas para ayudarte. puedes contactarme por este medio cuando necesites alguna asesoría sobre tu fondo de pensiones. Estaré encantada de asesorarte en lo que necesites. ¡Que tengas un buen día!"
+    ],
+    "saludo_inicial_agente": "Brani  Hola Patricia, gracias por escribirnos a este tu canal de atención exclusiva. ¿tienes alguna consulta sobre tu fondo de pensiones en la que pueda asesorarte?",
+    "despedida_agente": "Brani  Me escribes si tienes algún inconveniente, en el primer registro si no ingresas para ayudarte. puedes contactarme por este medio cuando necesites alguna asesoría sobre tu fondo de pensiones. Estaré encantada de asesorarte en lo que necesites. ¡Que tengas un buen día!",
+    "tiempo_primera_respuesta": "2 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 23,
+    "hubo_llamada": true,
+    "se_resolvio": "Sí",
+    "duracion_total": "37 minutos",
+    "total_mensajes": 73,
+    "mensajes_cliente": 34,
+    "mensajes_agente": 32
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 3,
+      "etiqueta": "Aceptable"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 3,
+      "etiqueta": "Aceptable",
+      "comentario": null
+    },
+    "feedback": "Has mostrado disposición constante, ofreciéndole enlaces, convocatorias a llamadas y guía paso a paso durante todo el proceso. La comunicación se mantuvo respetuosa y con intención de resolver, lo cual contribuyó a generar confianza. Para mejorar, sería útil validar la frustración de la afiliada cuando indica que algo “no funciona”, “se cortó” o que no sabe cómo avanzar, incorporando frases como “entiendo que esto puede ser confuso, gracias por tu paciencia mientras lo revisamos”. También ayudaría ofrecer disculpas claras cuando un enlace o intento de llamada falla, lo que reduce la percepción de desorden y ayuda a mantener la calma del usuario."
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "id": 6,
+  "participantes": {
+    "cliente": {
+      "nombre_completo": "UNKNOWN Pier",
+      "channel_id": "primaafp-whatsapp-51981627410",
+      "platform_contact_id": "51991405202",
+      "first_name": "Pier"
+    },
+    "agente_principal": "Christian Pérez",
+    "agente_email": "cperez@prima.com.pe"
+  },
+  "fecha_conversacion": "17/11/25",
+  "conversacion": [
+    {
+      "fecha": "17/11/25",
+      "hora": "11:50:09",
+      "emisor": "Cliente",
+      "mensaje": "Está alguien disponible xfavor"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:51:02",
+      "emisor": "Agente",
+      "mensaje": "Christian  Hola Enrique, bienvenido al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:08",
+      "emisor": "Cliente",
+      "mensaje": "Hola"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:10",
+      "emisor": "Cliente",
+      "mensaje": "Mire"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:15",
+      "emisor": "Cliente",
+      "mensaje": "Desde la mañana"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:25",
+      "emisor": "Cliente",
+      "mensaje": "Estoy tratando de hacer mi solicitud de retiro"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:29",
+      "emisor": "Cliente",
+      "mensaje": "Y siempre me salía"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:38",
+      "emisor": "Cliente",
+      "mensaje": "Intenté más tarde"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:44",
+      "emisor": "Cliente",
+      "mensaje": "Varias veces me salió eso"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:53",
+      "emisor": "Cliente",
+      "mensaje": "Ahora después de casi dos horas he vuelto a probar"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:54:55",
+      "emisor": "Cliente",
+      "mensaje": "Y me sale"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:55:59",
+      "emisor": "Cliente",
+      "mensaje": "a la primera me salió eso"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "11:58:53",
+      "emisor": "Agente",
+      "mensaje": "Christian  Estimado Enrique, en estos momentos se están presentando intermitencias en la web debido a la cantidad de personas que quedaron pendientes el fin de semana, muy aparte de ello, en la imagen que nos envías ,se verifica que la web de retiro se ha bloqueado por intentos fallidos. En este caso, por seguridad, la web se mantendrá bloqueada por 24 horas, en ese caso el sistema no nos permite poder manipular el acceso. Teniendo en cuenta que tu número de documento acaba en 9, el día de mañana también tienes la opción de ingresar la solicitud. Te recomendamos intentar el registro pero siempre a partir de medio día ya que en las primeras horas siempre hay numerosa cantidad de personas que ingresan a esta web, y puede llegarse a presentar intermitencias al momento del acceso."
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:02:06",
+      "emisor": "Cliente",
+      "mensaje": "Pero estimado"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:02:15",
+      "emisor": "Cliente",
+      "mensaje": "Ese mensaje sale ahora"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:02:25",
+      "emisor": "Cliente",
+      "mensaje": "Yo jamás ingrese datos errados"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:02:28",
+      "emisor": "Cliente",
+      "mensaje": "En la mañana"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:04:01",
+      "emisor": "Cliente",
+      "mensaje": "Y más de 4 veces intenté y siempre salía"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:04:27",
+      "emisor": "Cliente",
+      "mensaje": "Intenté más tarde"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:04:34",
+      "emisor": "Cliente",
+      "mensaje": "Era un error de su sistema"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:04:53",
+      "emisor": "Cliente",
+      "mensaje": "Y ahora q ingreso"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:05:05",
+      "emisor": "Cliente",
+      "mensaje": "Sale lo q la imagen"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:05:09",
+      "emisor": "Cliente",
+      "mensaje": "Como explicamos eso"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:05:20",
+      "emisor": "Cliente",
+      "mensaje": "Si yo no he cometido errores en mis datos"
+    },
+    {
+      "fecha": "17/11/25",
+      "hora": "12:06:15",
+      "emisor": "Agente",
+      "mensaje": "Christian  En este caso, para evitar que esto ocurra nuevamente estimado Enrique, mañana antes que intentes el registro, escríbenos para poder ayudarte con el ingreso de tu solicitud. Cuando hay un bloqueo de web, por más que tengamos la intención de retirar ese bloqueo, el sistema no nos va a permitir."
+    }
+  ],
+  "puntos_clave": {
+    "problema_cliente": "Está alguien disponible xfavor",
+    "solucion_agente": "Christian  Hola Enrique, bienvenido al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+    "frases_frustracion": [
+      "Yo jamás ingrese datos errados",
+      "Era un error de su sistema",
+      "Si yo no he cometido errores en mis datos"
+    ],
+    "frases_empatia": [
+      "Christian  Hola Enrique, bienvenido al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+      "Christian  En este caso, para evitar que esto ocurra nuevamente estimado Enrique, mañana antes que intentes el registro, escríbenos para poder ayudarte con el ingreso de tu solicitud. Cuando hay un bloqueo de web, por más que tengamos la intención de retirar ese bloqueo, el sistema no nos va a permitir."
+    ],
+    "saludo_inicial_agente": "Christian  Hola Enrique, bienvenido al canal de atención exclusiva de Prima AFP ¿en qué puedo ayudarte?",
+    "despedida_agente": null,
+    "tiempo_primera_respuesta": "0 minutos",
+    "calificacion_nps": null
+  },
+  "metricas_basicas": {
+    "uso_nombre_cliente": 0,
+    "hubo_llamada": false,
+    "se_resolvio": "En proceso",
+    "duracion_total": "16 minutos",
+    "total_mensajes": 32,
+    "mensajes_cliente": 22,
+    "mensajes_agente": 3
+  },
+  "evaluacion": {
+    "empatia_y_cercania": {
+      "puntaje": 3,
+      "etiqueta": "Aceptable"
+    },
+    "protocolo_y_calidad_comunicacion": {
+      "puntaje": 4,
+      "etiqueta": "Bueno"
+    },
+    "feedback": "Has mantenido un trato correcto y explicaste claramente el motivo del bloqueo y las alternativas para continuar, ofreciendo además apoyo para el día siguiente. Esto aporta tranquilidad y guía al afiliado. Para mejorar, sería importante reconocer explícitamente la frustración del usuario, especialmente cuando insiste en que el error no fue suyo y expresa molestia por la situación. Frases como “entiendo que esto puede ser frustrante, gracias por contarme lo ocurrido” ayudan a validar su experiencia. También sería valioso incluir una disculpa por los inconvenientes del sistema, incluso si no dependen de ti, lo que genera mayor sensación de acompañamiento."
+  }
+}
